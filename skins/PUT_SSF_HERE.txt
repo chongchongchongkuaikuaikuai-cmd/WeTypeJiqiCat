@@ -1,0 +1,1 @@
+﻿Put your Sogou .ssf skin file (e.g. 极其猫条·星眠轻摇 1.2.ssf) in this folder.
